@@ -1,208 +1,201 @@
 {
-  "platform": "windows-x64",
-  "packages": [
-    {
-      "id": "cortex.antigravity",
-      "name": "Antigravity",
-      "version": "1.1.0",
-      "filename": "cortex.antigravity-1.1.0.cortexapp",
-      "sha256": "6e46688ae37ed1c7c495ae30d4e3eb103f4c27de65c3150e5485db4404c55ad6"
-    },
-    {
-      "id": "cortex.antigravity-cli",
-      "name": "Antigravity CLI",
-      "version": "1.1.0",
-      "filename": "cortex.antigravity-cli-1.1.0.cortexapp",
-      "sha256": "76d0d52124ce8496edb017d83c0cbbf3c3890cb2992ac66e41138fa00f464eb3"
-    },
-    {
-      "id": "cortex.browser",
-      "name": "Браузер",
-      "version": "1.0.0",
-      "filename": "cortex.browser-1.0.0.cortexapp",
-      "sha256": "bf2e58d3cbdc67092d5db19537884b07f11dc6d2feb6111ab39dee534e10a7e3"
-    },
-    {
-      "id": "cortex.chat-status",
-      "name": "Статусы чатов",
-      "version": "1.0.0",
-      "filename": "cortex.chat-status-1.0.0.cortexapp",
-      "sha256": "00b1ac9bb277b07b63bb7b019c3e0f9cf49f42e3504bd942c41e7adcf5d3919d"
-    },
-    {
-      "id": "cortex.chats",
-      "name": "Чаты",
-      "version": "3.5.1",
-      "filename": "cortex.chats-3.5.1.cortexapp",
-      "sha256": "f5619249c30a16b41bf747a95ee396b0ac055395f000a6aae449f307295b7816"
-    },
-    {
-      "id": "databaser",
-      "name": "Databaser",
-      "version": "0.4.0",
-      "filename": "databaser-0.4.0.cortexapp",
-      "sha256": "688d47f007290fb39d1ae5ad9575ba5bce64b141f97dc0689f2f3b977800a942"
-    },
-    {
-      "id": "dialog-coach",
-      "name": "Советы по диалогам",
-      "version": "1.2.8",
-      "filename": "dialog-coach-1.2.8.cortexapp",
-      "sha256": "48a070bd214cf0e1a1e013f5180e42e21012aa837b12f3cf0546fd591806e11b"
-    },
-    {
-      "id": "cortex.dokploy",
-      "name": "Dokploy",
-      "version": "1.3.0",
-      "filename": "cortex.dokploy-1.3.0.cortexapp",
-      "sha256": "ddbce0d7ab22157306fa45950b56fd78afdb3718a7ebee0e176c8f1a9e30703a"
-    },
-    {
-      "id": "cortex.editor-engine",
-      "name": "Движок редактора",
-      "version": "1.1.0",
-      "filename": "cortex.editor-engine-1.1.0.cortexapp",
-      "sha256": "008fd58284ac357c4a3a3db7e818ffaf5122211f70cfb5c19dfc6f0dac229da0"
-    },
-    {
-      "id": "cortex.file-editor",
-      "name": "Редактор файлов",
-      "version": "1.3.0",
-      "filename": "cortex.file-editor-1.3.0.cortexapp",
-      "sha256": "e70343f2c5049972f55f3e09d0e133c4b65ecf5aebcaa9e5d8bed2ebb4efd5a2"
-    },
-    {
-      "id": "cortex.file-tree",
-      "name": "Дерево файлов",
-      "version": "1.0.1",
-      "filename": "cortex.file-tree-1.0.1.cortexapp",
-      "sha256": "ea4638a34b0c65794a99a58871351a16df7b40a8c002c4ff31a607edb58a3da8"
-    },
-    {
-      "id": "cortex.git",
-      "name": "Git",
-      "version": "2.1.1",
-      "filename": "cortex.git-2.1.1.cortexapp",
-      "sha256": "c86c074311a01df9f4bbc4f96f22526eb32cb3fad9f636a48240f17ba6ca6d70"
-    },
-    {
-      "id": "gitlab.connection",
-      "name": "Подключение GitLab",
-      "version": "1.3.0",
-      "filename": "gitlab.connection-1.3.0.cortexapp",
-      "sha256": "5602eef018288e0bb2f742163e5c57684edc51dd164203d493a06586cebd57f1"
-    },
-    {
-      "id": "cortex.hooks",
-      "name": "Hooks",
-      "version": "1.0.2",
-      "filename": "cortex.hooks-1.0.2.cortexapp",
-      "sha256": "a47604da9ae5bed0305d90cfc00b3704ac302159efaf9d3127bcff03a887d77b"
-    },
-    {
-      "id": "cortex.mcp",
-      "name": "MCP-серверы",
-      "version": "1.4.0",
-      "filename": "cortex.mcp-1.4.0.cortexapp",
-      "sha256": "557d8fde700aa31794460718b27e47319354e36de5223f1650c1f6c4d449cfbf"
-    },
-    {
-      "id": "nika.deploys",
-      "name": "Деплои Nika",
-      "version": "1.6.0",
-      "filename": "nika.deploys-1.6.0.cortexapp",
-      "sha256": "ce93b4add89a9b7656532185a6f8f0e9e98e3c9c0e8de037718af9273ea8fddb"
-    },
-    {
-      "id": "producto",
-      "name": "Producto",
-      "version": "0.1.3",
-      "filename": "producto-0.1.3.cortexapp",
-      "sha256": "89df5c1dbbe2b1292d8e746276267cd68cfe1e1eb09f0396149721652fd87eae"
-    },
-    {
-      "id": "cortex.provider-claude",
-      "name": "Claude Code provider",
-      "version": "1.0.0",
-      "filename": "cortex.provider-claude-1.0.0.cortexapp",
-      "sha256": "d8a12a5e5aa642c1f18555b0944e6417ac7992ef454535d442263a1665154579"
-    },
-    {
-      "id": "cortex.provider-codex",
-      "name": "Codex provider",
-      "version": "1.5.0",
-      "filename": "cortex.provider-codex-1.5.0.cortexapp",
-      "sha256": "229d37e0b6e42715bc46c600865492e27789f505a3ba2be998319ee0b1253f17"
-    },
-    {
-      "id": "cortex.provider-koda",
-      "name": "Koda provider",
-      "version": "1.0.0",
-      "filename": "cortex.provider-koda-1.0.0.cortexapp",
-      "sha256": "988da9a0fa03c4170e993c3d6b59e25db25845542c93c1b399dcf8eeaa6b3f79"
-    },
-    {
-      "id": "cortex.provider-opencode",
-      "name": "OpenCode provider",
-      "version": "1.0.0",
-      "filename": "cortex.provider-opencode-1.0.0.cortexapp",
-      "sha256": "f91eb6b119fb99cf3bb966762ab8d852002cc55f5e6d49652b1b7c9c1759451b"
-    },
-    {
-      "id": "cortex.resource-monitor",
-      "name": "Ресурсы компьютера",
-      "version": "1.0.1",
-      "filename": "cortex.resource-monitor-1.0.1.cortexapp",
-      "sha256": "4d78cd0db583b57b564729ced8e845d1cd49b77619340d41c38a632ab56e8c0d"
-    },
-    {
-      "id": "cortex.shell-orbit",
-      "name": "Orbit",
-      "version": "1.0.7",
-      "filename": "cortex.shell-orbit-1.0.7.cortexapp",
-      "sha256": "7cbc6ed36d4292fdc8bf9a2a4a53d67f1d006a3211911589c9103a87e272d311"
-    },
-    {
-      "id": "cortex.shell-standard",
-      "name": "Стандартная тема Cortex",
-      "version": "2.0.9",
-      "filename": "cortex.shell-standard-2.0.9.cortexapp",
-      "sha256": "02e7b9c1db725ca3af0b1d8daf1815200a7836cd5bc903b3216802ac0581c4ac"
-    },
-    {
-      "id": "cortex.skills",
-      "name": "Скиллы",
-      "version": "1.1.4",
-      "filename": "cortex.skills-1.1.4.cortexapp",
-      "sha256": "196bf7499628276f5d486e2b012f731d10e5fd9bc9749cfc2a65dcfdabc5eaa0"
-    },
-    {
-      "id": "tasks",
-      "name": "Задачи",
-      "version": "1.6.9",
-      "filename": "tasks-1.6.9.cortexapp",
-      "sha256": "75394e9ddb1b4d86f8b665cbf0c980576be4c7c96ee596adff046fa99e5b78cf"
-    },
-    {
-      "id": "cortex.terminal",
-      "name": "Терминал агентов",
-      "version": "1.1.0",
-      "filename": "cortex.terminal-1.1.0.cortexapp",
-      "sha256": "072750e0e4cf340448ad405e8410a1005849077122c6655e84ea4c3c414cd0bb"
-    },
-    {
-      "id": "cortex.chats.voice",
-      "name": "Голосовой ввод",
-      "version": "1.0.0",
-      "filename": "cortex.chats.voice-1.0.0.cortexapp",
-      "sha256": "6a2ec5dee43027ab6c735477374ecd409d496303a0c2dff077b5cf7f7a580a96"
-    },
-    {
-      "id": "cortex.workspace",
-      "name": "Рабочая область",
-      "version": "1.0.0",
-      "filename": "cortex.workspace-1.0.0.cortexapp",
-      "sha256": "5fd6239878b4c2aad2e992e05f45a76404b23928c63d57111bb298edb847ce73"
-    }
-  ]
+    "platform":  "windows-x64",
+    "packages":  [
+                     {
+                         "id":  "cortex.antigravity",
+                         "name":  "Antigravity",
+                         "version":  "1.1.0",
+                         "filename":  "cortex.antigravity-1.1.0.cortexapp",
+                         "sha256":  "6e46688ae37ed1c7c495ae30d4e3eb103f4c27de65c3150e5485db4404c55ad6"
+                     },
+                     {
+                         "id":  "cortex.antigravity-cli",
+                         "name":  "Antigravity CLI",
+                         "version":  "1.1.0",
+                         "filename":  "cortex.antigravity-cli-1.1.0.cortexapp",
+                         "sha256":  "76d0d52124ce8496edb017d83c0cbbf3c3890cb2992ac66e41138fa00f464eb3"
+                     },
+                     {
+                         "id":  "cortex.browser",
+                         "name":  "Браузер",
+                         "version":  "1.0.0",
+                         "filename":  "cortex.browser-1.0.0.cortexapp",
+                         "sha256":  "bf2e58d3cbdc67092d5db19537884b07f11dc6d2feb6111ab39dee534e10a7e3"
+                     },
+                     {
+                         "id":  "cortex.chat-status",
+                         "name":  "Статусы чатов",
+                         "version":  "1.0.0",
+                         "filename":  "cortex.chat-status-1.0.0.cortexapp",
+                         "sha256":  "00b1ac9bb277b07b63bb7b019c3e0f9cf49f42e3504bd942c41e7adcf5d3919d"
+                     },
+                     {
+                         "id":  "cortex.chats",
+                         "name":  "Чаты",
+                         "version":  "3.5.1",
+                         "filename":  "cortex.chats-3.5.1.cortexapp",
+                         "sha256":  "f5619249c30a16b41bf747a95ee396b0ac055395f000a6aae449f307295b7816"
+                     },
+                     {
+                         "id":  "databaser",
+                         "name":  "Databaser",
+                         "version":  "0.4.0",
+                         "filename":  "databaser-0.4.0.cortexapp",
+                         "sha256":  "688d47f007290fb39d1ae5ad9575ba5bce64b141f97dc0689f2f3b977800a942"
+                     },
+                     {
+                         "id":  "dialog-coach",
+                         "name":  "Советы по диалогам",
+                         "version":  "1.2.8",
+                         "filename":  "dialog-coach-1.2.8.cortexapp",
+                         "sha256":  "48a070bd214cf0e1a1e013f5180e42e21012aa837b12f3cf0546fd591806e11b"
+                     },
+                     {
+                         "id":  "cortex.dokploy",
+                         "name":  "Dokploy",
+                         "version":  "1.3.0",
+                         "filename":  "cortex.dokploy-1.3.0.cortexapp",
+                         "sha256":  "ddbce0d7ab22157306fa45950b56fd78afdb3718a7ebee0e176c8f1a9e30703a"
+                     },
+                     {
+                         "id":  "cortex.editor-engine",
+                         "name":  "Движок редактора",
+                         "version":  "1.1.0",
+                         "filename":  "cortex.editor-engine-1.1.0.cortexapp",
+                         "sha256":  "008fd58284ac357c4a3a3db7e818ffaf5122211f70cfb5c19dfc6f0dac229da0"
+                     },
+                     {
+                         "id":  "cortex.file-editor",
+                         "name":  "Редактор файлов",
+                         "version":  "1.3.0",
+                         "filename":  "cortex.file-editor-1.3.0.cortexapp",
+                         "sha256":  "e70343f2c5049972f55f3e09d0e133c4b65ecf5aebcaa9e5d8bed2ebb4efd5a2"
+                     },
+                     {
+                         "id":  "cortex.file-tree",
+                         "name":  "Дерево файлов",
+                         "version":  "1.0.1",
+                         "filename":  "cortex.file-tree-1.0.1.cortexapp",
+                         "sha256":  "ea4638a34b0c65794a99a58871351a16df7b40a8c002c4ff31a607edb58a3da8"
+                     },
+                     {
+                         "id":  "cortex.git",
+                         "name":  "Git",
+                         "version":  "2.1.1",
+                         "filename":  "cortex.git-2.1.1.cortexapp",
+                         "sha256":  "c86c074311a01df9f4bbc4f96f22526eb32cb3fad9f636a48240f17ba6ca6d70"
+                     },
+                     {
+                         "id":  "gitlab.connection",
+                         "name":  "Подключение GitLab",
+                         "version":  "1.3.0",
+                         "filename":  "gitlab.connection-1.3.0.cortexapp",
+                         "sha256":  "5602eef018288e0bb2f742163e5c57684edc51dd164203d493a06586cebd57f1"
+                     },
+                     {
+                         "id":  "cortex.hooks",
+                         "name":  "Hooks",
+                         "version":  "1.0.2",
+                         "filename":  "cortex.hooks-1.0.2.cortexapp",
+                         "sha256":  "a47604da9ae5bed0305d90cfc00b3704ac302159efaf9d3127bcff03a887d77b"
+                     },
+                     {
+                         "id":  "cortex.mcp",
+                         "name":  "MCP-серверы",
+                         "version":  "1.4.0",
+                         "filename":  "cortex.mcp-1.4.0.cortexapp",
+                         "sha256":  "557d8fde700aa31794460718b27e47319354e36de5223f1650c1f6c4d449cfbf"
+                     },
+                     {
+                         "id":  "nika.deploys",
+                         "name":  "Деплои Nika",
+                         "version":  "1.6.0",
+                         "filename":  "nika.deploys-1.6.0.cortexapp",
+                         "sha256":  "ce93b4add89a9b7656532185a6f8f0e9e98e3c9c0e8de037718af9273ea8fddb"
+                     },
+                     {
+                         "id":  "producto",
+                         "name":  "Producto",
+                         "version":  "0.1.3",
+                         "filename":  "producto-0.1.3.cortexapp",
+                         "sha256":  "89df5c1dbbe2b1292d8e746276267cd68cfe1e1eb09f0396149721652fd87eae"
+                     },
+                     {
+                         "id":  "cortex.provider-claude",
+                         "name":  "Claude Code provider",
+                         "version":  "1.0.0",
+                         "filename":  "cortex.provider-claude-1.0.0.cortexapp",
+                         "sha256":  "d8a12a5e5aa642c1f18555b0944e6417ac7992ef454535d442263a1665154579"
+                     },
+                     {
+                         "id":  "cortex.provider-codex",
+                         "name":  "Codex provider",
+                         "version":  "1.5.0",
+                         "filename":  "cortex.provider-codex-1.5.0.cortexapp",
+                         "sha256":  "229d37e0b6e42715bc46c600865492e27789f505a3ba2be998319ee0b1253f17"
+                     },
+                     {
+                         "id":  "cortex.provider-koda",
+                         "name":  "Koda provider",
+                         "version":  "1.0.0",
+                         "filename":  "cortex.provider-koda-1.0.0.cortexapp",
+                         "sha256":  "988da9a0fa03c4170e993c3d6b59e25db25845542c93c1b399dcf8eeaa6b3f79"
+                     },
+                     {
+                         "id":  "cortex.provider-opencode",
+                         "name":  "OpenCode provider",
+                         "version":  "1.0.0",
+                         "filename":  "cortex.provider-opencode-1.0.0.cortexapp",
+                         "sha256":  "f91eb6b119fb99cf3bb966762ab8d852002cc55f5e6d49652b1b7c9c1759451b"
+                     },
+                     {
+                         "id":  "cortex.resource-monitor",
+                         "name":  "Ресурсы компьютера",
+                         "version":  "1.0.1",
+                         "filename":  "cortex.resource-monitor-1.0.1.cortexapp",
+                         "sha256":  "4d78cd0db583b57b564729ced8e845d1cd49b77619340d41c38a632ab56e8c0d"
+                     },
+                     {
+                         "id":  "cortex.shell-standard",
+                         "name":  "Стандартная тема Cortex",
+                         "version":  "2.0.9",
+                         "filename":  "cortex.shell-standard-2.0.9.cortexapp",
+                         "sha256":  "02e7b9c1db725ca3af0b1d8daf1815200a7836cd5bc903b3216802ac0581c4ac"
+                     },
+                     {
+                         "id":  "cortex.skills",
+                         "name":  "Скиллы",
+                         "version":  "1.1.4",
+                         "filename":  "cortex.skills-1.1.4.cortexapp",
+                         "sha256":  "196bf7499628276f5d486e2b012f731d10e5fd9bc9749cfc2a65dcfdabc5eaa0"
+                     },
+                     {
+                         "id":  "tasks",
+                         "name":  "Задачи",
+                         "version":  "1.6.9",
+                         "filename":  "tasks-1.6.9.cortexapp",
+                         "sha256":  "75394e9ddb1b4d86f8b665cbf0c980576be4c7c96ee596adff046fa99e5b78cf"
+                     },
+                     {
+                         "id":  "cortex.terminal",
+                         "name":  "Терминал агентов",
+                         "version":  "1.1.0",
+                         "filename":  "cortex.terminal-1.1.0.cortexapp",
+                         "sha256":  "072750e0e4cf340448ad405e8410a1005849077122c6655e84ea4c3c414cd0bb"
+                     },
+                     {
+                         "id":  "cortex.chats.voice",
+                         "name":  "Голосовой ввод",
+                         "version":  "1.0.0",
+                         "filename":  "cortex.chats.voice-1.0.0.cortexapp",
+                         "sha256":  "6a2ec5dee43027ab6c735477374ecd409d496303a0c2dff077b5cf7f7a580a96"
+                     },
+                     {
+                         "id":  "cortex.workspace",
+                         "name":  "Рабочая область",
+                         "version":  "1.0.0",
+                         "filename":  "cortex.workspace-1.0.0.cortexapp",
+                         "sha256":  "5fd6239878b4c2aad2e992e05f45a76404b23928c63d57111bb298edb847ce73"
+                     }
+                 ]
 }
