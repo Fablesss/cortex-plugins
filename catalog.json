@@ -20,7 +20,7 @@
       "name": "Браузер",
       "version": "1.0.0",
       "filename": "cortex.browser-1.0.0.cortexapp",
-      "sha256": "cd33afcc9702fc4883d196fcb58a1c87e0fc5d1c46590597da739fdc6c0ad4a7"
+      "sha256": "bf2e58d3cbdc67092d5db19537884b07f11dc6d2feb6111ab39dee534e10a7e3"
     },
     {
       "id": "cortex.chat-status",
@@ -55,7 +55,7 @@
       "name": "Dokploy",
       "version": "1.3.0",
       "filename": "cortex.dokploy-1.3.0.cortexapp",
-      "sha256": "4681a047023755a757405c449b40fca13f6486e625ee79248224ac5fbe8c3c22"
+      "sha256": "ddbce0d7ab22157306fa45950b56fd78afdb3718a7ebee0e176c8f1a9e30703a"
     },
     {
       "id": "cortex.editor-engine",
@@ -158,16 +158,16 @@
     {
       "id": "cortex.shell-orbit",
       "name": "Orbit",
-      "version": "1.0.4",
-      "filename": "cortex.shell-orbit-1.0.4.cortexapp",
-      "sha256": "b9aeeb15641c724d7de30d7158e91b1452c06f3a12741cb88f27834a4ea70d7a"
+      "version": "1.0.5",
+      "filename": "cortex.shell-orbit-1.0.5.cortexapp",
+      "sha256": "f7cc984f896b6565a80f07df4020293bf44e0dcad4d0531cf0cbc6b8d1935bf8"
     },
     {
       "id": "cortex.shell-standard",
       "name": "Стандартная тема Cortex",
-      "version": "2.0.6",
-      "filename": "cortex.shell-standard-2.0.6.cortexapp",
-      "sha256": "8d2ae222d67e619ea584a216472110f6f4b4f365fd81f39d3bd43d7d13aec053"
+      "version": "2.0.7",
+      "filename": "cortex.shell-standard-2.0.7.cortexapp",
+      "sha256": "b5f88c66c24ede5db74d5222ac48f629cb9b5c5aae8e26aff90d31742cadc6f2"
     },
     {
       "id": "cortex.skills",
