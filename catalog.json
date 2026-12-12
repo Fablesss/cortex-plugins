@@ -46,9 +46,9 @@
     {
       "id": "dialog-coach",
       "name": "Советы по диалогам",
-      "version": "1.2.7",
-      "filename": "dialog-coach-1.2.7.cortexapp",
-      "sha256": "d3cf2f0000d9b1ffefeaa90bd49ab60b13574358de98cb4c4ffbdecfeefb73d1"
+      "version": "1.2.8",
+      "filename": "dialog-coach-1.2.8.cortexapp",
+      "sha256": "48a070bd214cf0e1a1e013f5180e42e21012aa837b12f3cf0546fd591806e11b"
     },
     {
       "id": "cortex.dokploy",
