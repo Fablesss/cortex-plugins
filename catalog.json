@@ -32,9 +32,23 @@
     {
       "id": "cortex.chats",
       "name": "Чаты",
-      "version": "3.6.0",
-      "filename": "cortex.chats-3.6.0.cortexapp",
-      "sha256": "2b4bbcef6d3a4664f448d1d44f7909f6ec4912ba95df65eeba843f5ecc02d04a"
+      "version": "3.11.2",
+      "filename": "cortex.chats-3.11.2.cortexapp",
+      "sha256": "a119a152ee98c8b1ddc256bc6590fd285232d329be03a06f37cac2a2470be131"
+    },
+    {
+      "id": "cortex.claude-ssh",
+      "name": "Claude SSH",
+      "version": "1.7.1",
+      "filename": "cortex.claude-ssh-1.7.1.cortexapp",
+      "sha256": "c5355e752f7e5da08746d833a0921b9040702fa793dd4fea8f45c42952e2f33a"
+    },
+    {
+      "id": "cortex.claude-ssh-cli",
+      "name": "Claude SSH CLI",
+      "version": "1.8.0",
+      "filename": "cortex.claude-ssh-cli-1.8.0.cortexapp",
+      "sha256": "36f093f46692e3f9a7bfa17e50476afc190d912a1d53a49cafd7693e4b487521"
     },
     {
       "id": "databaser",
@@ -42,6 +56,13 @@
       "version": "0.4.0",
       "filename": "databaser-0.4.0.cortexapp",
       "sha256": "688d47f007290fb39d1ae5ad9575ba5bce64b141f97dc0689f2f3b977800a942"
+    },
+    {
+      "id": "cortex.desktop-receiver",
+      "name": "Удалённые чаты",
+      "version": "1.4.0",
+      "filename": "cortex.desktop-receiver-1.4.0.cortexapp",
+      "sha256": "318579336a7482f700c693bd1e405ae680d68641f1c4d7f5b44bdb999e9e3c57"
     },
     {
       "id": "dialog-coach",
@@ -123,30 +144,30 @@
     {
       "id": "cortex.provider-claude",
       "name": "Claude Code provider",
-      "version": "1.0.0",
-      "filename": "cortex.provider-claude-1.0.0.cortexapp",
-      "sha256": "d8a12a5e5aa642c1f18555b0944e6417ac7992ef454535d442263a1665154579"
+      "version": "1.0.1",
+      "filename": "cortex.provider-claude-1.0.1.cortexapp",
+      "sha256": "5cc463a02fd4bf3d9403d5d625dc035c0e6d66571ed1c4497c8828250bd76c0a"
     },
     {
       "id": "cortex.provider-codex",
       "name": "Codex provider",
-      "version": "1.6.1",
-      "filename": "cortex.provider-codex-1.6.1.cortexapp",
-      "sha256": "faeb810ebc7c5891b0f7b67dd90af7b6460fc3f200b83e80fbaefac37f917216"
+      "version": "1.10.3",
+      "filename": "cortex.provider-codex-1.10.3.cortexapp",
+      "sha256": "8c326588476b8f4c6df76e1584a0a2b5eed74c220738bf32539fade4abfbdc30"
     },
     {
       "id": "cortex.provider-koda",
       "name": "Koda provider",
-      "version": "1.0.0",
-      "filename": "cortex.provider-koda-1.0.0.cortexapp",
-      "sha256": "988da9a0fa03c4170e993c3d6b59e25db25845542c93c1b399dcf8eeaa6b3f79"
+      "version": "1.0.1",
+      "filename": "cortex.provider-koda-1.0.1.cortexapp",
+      "sha256": "f50c85571655361cdcb8ee450ff38887fe1164f2504848c421513446b6e7ba31"
     },
     {
       "id": "cortex.provider-opencode",
       "name": "OpenCode provider",
-      "version": "1.0.0",
-      "filename": "cortex.provider-opencode-1.0.0.cortexapp",
-      "sha256": "f91eb6b119fb99cf3bb966762ab8d852002cc55f5e6d49652b1b7c9c1759451b"
+      "version": "1.0.1",
+      "filename": "cortex.provider-opencode-1.0.1.cortexapp",
+      "sha256": "a9be5309df555644e907091e87d1dd30031612d776c9b81a96e6097b4dd1e95d"
     },
     {
       "id": "cortex.resource-monitor",
@@ -158,23 +179,30 @@
     {
       "id": "cortex.shell-standard",
       "name": "Стандартная тема Cortex",
-      "version": "2.1.7",
-      "filename": "cortex.shell-standard-2.1.7.cortexapp",
-      "sha256": "cce09b2075c45672c34299f1c92cf01c3d8b5dd8445c0364f6d35e3b16e6b72e"
+      "version": "2.9.0",
+      "filename": "cortex.shell-standard-2.9.0.cortexapp",
+      "sha256": "59520fdca4d887aaf28a46b0949ca8ce4261d4cab77c20ff35fd979366774d9c"
     },
     {
       "id": "cortex.skills",
       "name": "Скиллы",
-      "version": "1.1.5",
-      "filename": "cortex.skills-1.1.5.cortexapp",
-      "sha256": "d63968c2c7d7901ef24040a3a87ad34fd86aaa0154e3b62a1ecef6cbc3dbdea5"
+      "version": "1.2.0",
+      "filename": "cortex.skills-1.2.0.cortexapp",
+      "sha256": "1d84747dba719459bedba8076e9fa92c8ac3eb9f821062ce57786de51af49d84"
+    },
+    {
+      "id": "cortex.ssh-tools",
+      "name": "Инструменты ПК для SSH",
+      "version": "1.2.0",
+      "filename": "cortex.ssh-tools-1.2.0.cortexapp",
+      "sha256": "b45cb11fc1f5de6525bb3ef9098bec16190211229e75b3d4ab4c8372deec2ce0"
     },
     {
       "id": "tasks",
       "name": "Задачи",
-      "version": "1.6.9",
-      "filename": "tasks-1.6.9.cortexapp",
-      "sha256": "75394e9ddb1b4d86f8b665cbf0c980576be4c7c96ee596adff046fa99e5b78cf"
+      "version": "1.9.0",
+      "filename": "tasks-1.9.0.cortexapp",
+      "sha256": "b6d7d90cbf6303a85712a52f0116f00f472b6940fec03de287368c01917f1c59"
     },
     {
       "id": "cortex.terminal",
