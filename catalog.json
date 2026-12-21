@@ -32,9 +32,9 @@
     {
       "id": "cortex.chats",
       "name": "Чаты",
-      "version": "3.12.5",
-      "filename": "cortex.chats-3.12.5.cortexapp",
-      "sha256": "55415eb064937b99772bd5406f5c56b7abe883b0352984c62f65121bee31519b"
+      "version": "3.12.6",
+      "filename": "cortex.chats-3.12.6.cortexapp",
+      "sha256": "dd34cccd4f7fffbc259ad95249dfd63ec6f29d9d7f7cd494df0a9e9db97a8ba2"
     },
     {
       "id": "cortex.claude-ssh",
@@ -179,9 +179,9 @@
     {
       "id": "cortex.shell-standard",
       "name": "Стандартная тема Cortex",
-      "version": "2.10.10",
-      "filename": "cortex.shell-standard-2.10.10.cortexapp",
-      "sha256": "8ec2a002300b24a3b6fe956ca231afbf125766bcbd2450e3d673b57c8e47d039"
+      "version": "2.10.11",
+      "filename": "cortex.shell-standard-2.10.11.cortexapp",
+      "sha256": "57aef5bb5e779f4a172b4d2423e81a991bcff953cfc5670370e10b911d452afd"
     },
     {
       "id": "cortex.skills",
