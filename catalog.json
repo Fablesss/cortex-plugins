@@ -32,9 +32,9 @@
     {
       "id": "cortex.chats",
       "name": "Чаты",
-      "version": "3.11.2",
-      "filename": "cortex.chats-3.11.2.cortexapp",
-      "sha256": "a119a152ee98c8b1ddc256bc6590fd285232d329be03a06f37cac2a2470be131"
+      "version": "3.12.0",
+      "filename": "cortex.chats-3.12.0.cortexapp",
+      "sha256": "7c5c330129862f6da459b362dc6e12e33d1a8bf96c3ff51db1743ede004316e3"
     },
     {
       "id": "cortex.claude-ssh",
@@ -60,9 +60,9 @@
     {
       "id": "cortex.desktop-receiver",
       "name": "Удалённые чаты",
-      "version": "1.4.0",
-      "filename": "cortex.desktop-receiver-1.4.0.cortexapp",
-      "sha256": "318579336a7482f700c693bd1e405ae680d68641f1c4d7f5b44bdb999e9e3c57"
+      "version": "1.5.0",
+      "filename": "cortex.desktop-receiver-1.5.0.cortexapp",
+      "sha256": "c29f56f9cd35a57c2faf49de64f859a28243f03762152246fe7a229a956b9a3c"
     },
     {
       "id": "dialog-coach",
@@ -179,9 +179,9 @@
     {
       "id": "cortex.shell-standard",
       "name": "Стандартная тема Cortex",
-      "version": "2.9.0",
-      "filename": "cortex.shell-standard-2.9.0.cortexapp",
-      "sha256": "59520fdca4d887aaf28a46b0949ca8ce4261d4cab77c20ff35fd979366774d9c"
+      "version": "2.10.0",
+      "filename": "cortex.shell-standard-2.10.0.cortexapp",
+      "sha256": "4ab5a1ecbd5108763d045c820c9257fbaaacd7e87d87b540f5187649ef1e5efb"
     },
     {
       "id": "cortex.skills",
