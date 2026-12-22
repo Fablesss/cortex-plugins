@@ -179,9 +179,9 @@
     {
       "id": "cortex.shell-standard",
       "name": "Стандартная тема Cortex",
-      "version": "2.12.0",
-      "filename": "cortex.shell-standard-2.12.0.cortexapp",
-      "sha256": "3db355cbb616f270559ad91b43454e74dff65164d7c77eefed7eee129a5a7fde"
+      "version": "2.12.2",
+      "filename": "cortex.shell-standard-2.12.2.cortexapp",
+      "sha256": "dae2e06a3e8a947a82dc7956c29aab1a11e57e5e16a9d8300e1ced1992b8411d"
     },
     {
       "id": "cortex.skills",
