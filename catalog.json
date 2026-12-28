@@ -32,9 +32,9 @@
     {
       "id": "cortex.chats",
       "name": "Чаты",
-      "version": "3.13.0",
-      "filename": "cortex.chats-3.13.0.cortexapp",
-      "sha256": "d0ec33107b76b1d15c41aaf0bf12fc9c4d283051ace47aa9b0c7462e300bf79b"
+      "version": "3.14.17",
+      "filename": "cortex.chats-3.14.17.cortexapp",
+      "sha256": "90eaa5661358b15182095b09ee15dcdd1b2d2a8247ad11c1991c794625e4c33d"
     },
     {
       "id": "cortex.claude-ssh",
@@ -60,9 +60,9 @@
     {
       "id": "cortex.desktop-receiver",
       "name": "Удалённые чаты",
-      "version": "1.5.0",
-      "filename": "cortex.desktop-receiver-1.5.0.cortexapp",
-      "sha256": "c29f56f9cd35a57c2faf49de64f859a28243f03762152246fe7a229a956b9a3c"
+      "version": "1.8.2",
+      "filename": "cortex.desktop-receiver-1.8.2.cortexapp",
+      "sha256": "385cebbf7144683360b31f3e20ec58666c60a27bb8a4e820812841854b875819"
     },
     {
       "id": "dialog-coach",
@@ -128,6 +128,41 @@
       "sha256": "557d8fde700aa31794460718b27e47319354e36de5223f1650c1f6c4d449cfbf"
     },
     {
+      "id": "mobile-approvals",
+      "name": "Мобильные разрешения агентов",
+      "version": "1.1.0",
+      "filename": "mobile-approvals-1.1.0.cortexapp",
+      "sha256": "13ef3fb983cf724ea5f535fe2d4abfa94fb46af1e3a9204239d60d680c88141d"
+    },
+    {
+      "id": "chats",
+      "name": "Мобильные чаты Cortex",
+      "version": "1.7.0",
+      "filename": "chats-1.7.0.cortexapp",
+      "sha256": "9617245724400ac0d078527b40d9fad30cea058a7857fdea94c6f9870a0c1930"
+    },
+    {
+      "id": "counter",
+      "name": "Пример мобильной панели — счётчик",
+      "version": "1.1.0",
+      "filename": "counter-1.1.0.cortexapp",
+      "sha256": "51e02441497d33cfc9e472019d43ef44dd8516ac2f8264261d24b566dcc2b39a"
+    },
+    {
+      "id": "cortex.mobile-gateway",
+      "name": "Cortex Mobile",
+      "version": "1.8.0",
+      "filename": "cortex.mobile-gateway-1.8.0.cortexapp",
+      "sha256": "d369f3393a8151a98b0b62cb09207cb80cfd1c799d4ca7e2249f657e74215fc2"
+    },
+    {
+      "id": "cortex.mobile-metrics",
+      "name": "Мобильные показатели",
+      "version": "1.7.0",
+      "filename": "cortex.mobile-metrics-1.7.0.cortexapp",
+      "sha256": "de4f22b973df3d2227bcd26e9b9d332002e8fed34d9076330d5842044b86816b"
+    },
+    {
       "id": "nika.deploys",
       "name": "Деплои Nika",
       "version": "1.6.0",
@@ -140,6 +175,13 @@
       "version": "0.1.3",
       "filename": "producto-0.1.3.cortexapp",
       "sha256": "89df5c1dbbe2b1292d8e746276267cd68cfe1e1eb09f0396149721652fd87eae"
+    },
+    {
+      "id": "cortex.project-files",
+      "name": "Файлы проектов Cortex",
+      "version": "1.0.0",
+      "filename": "cortex.project-files-1.0.0.cortexapp",
+      "sha256": "a7577e3e4522ee9d1c2529c6af962be018a57f294823aadde005e2dcc131be1c"
     },
     {
       "id": "cortex.provider-claude",
@@ -179,9 +221,9 @@
     {
       "id": "cortex.shell-standard",
       "name": "Стандартная тема Cortex",
-      "version": "2.12.2",
-      "filename": "cortex.shell-standard-2.12.2.cortexapp",
-      "sha256": "dae2e06a3e8a947a82dc7956c29aab1a11e57e5e16a9d8300e1ced1992b8411d"
+      "version": "2.21.9",
+      "filename": "cortex.shell-standard-2.21.9.cortexapp",
+      "sha256": "da9c74294fdd12030052e407ca32cb57d454fd18a77bfc48ab9c171bedae7106"
     },
     {
       "id": "cortex.skills",
@@ -200,9 +242,9 @@
     {
       "id": "tasks",
       "name": "Задачи",
-      "version": "1.9.0",
-      "filename": "tasks-1.9.0.cortexapp",
-      "sha256": "b6d7d90cbf6303a85712a52f0116f00f472b6940fec03de287368c01917f1c59"
+      "version": "1.10.0",
+      "filename": "tasks-1.10.0.cortexapp",
+      "sha256": "66ce7dd46f2875ddc08f308981232f5ee10bac1deeb8deead9592ab2ee2f585f"
     },
     {
       "id": "cortex.terminal",
