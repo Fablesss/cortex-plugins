@@ -102,9 +102,9 @@
     {
       "id": "cortex.git",
       "name": "Git",
-      "version": "2.1.1",
-      "filename": "cortex.git-2.1.1.cortexapp",
-      "sha256": "c86c074311a01df9f4bbc4f96f22526eb32cb3fad9f636a48240f17ba6ca6d70"
+      "version": "2.1.2",
+      "filename": "cortex.git-2.1.2.cortexapp",
+      "sha256": "ec96cd7bf361c88da81d7f0846ec1816015365f7e4855356be41f231fb7b8b53"
     },
     {
       "id": "gitlab.connection",
