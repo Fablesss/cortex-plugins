@@ -52,12 +52,12 @@
     {
       "id": "cortex.chats",
       "name": "Чаты",
-      "version": "3.14.17",
+      "version": "3.14.21",
       "artifacts": [
         {
           "target": "portable",
-          "filename": "cortex.chats-3.14.17.cortexapp",
-          "sha256": "90eaa5661358b15182095b09ee15dcdd1b2d2a8247ad11c1991c794625e4c33d"
+          "filename": "cortex.chats-3.14.21.cortexapp",
+          "sha256": "ab780575700eb994f697b71f74c0115fa4d3f306f0883887264725edd7552c58"
         }
       ]
     },
@@ -381,12 +381,12 @@
     {
       "id": "cortex.shell-standard",
       "name": "Стандартная тема Cortex",
-      "version": "2.21.9",
+      "version": "2.22.2",
       "artifacts": [
         {
           "target": "portable",
-          "filename": "cortex.shell-standard-2.21.9.cortexapp",
-          "sha256": "da9c74294fdd12030052e407ca32cb57d454fd18a77bfc48ab9c171bedae7106"
+          "filename": "cortex.shell-standard-2.22.2.cortexapp",
+          "sha256": "8195abaa7dac2246e9b24ee36b30346ab4c83bb28564aff47693ba48b970b03a"
         }
       ]
     },
@@ -521,9 +521,9 @@
     {
       "id": "cortex.chats",
       "name": "Чаты",
-      "version": "3.14.17",
-      "filename": "cortex.chats-3.14.17.cortexapp",
-      "sha256": "90eaa5661358b15182095b09ee15dcdd1b2d2a8247ad11c1991c794625e4c33d",
+      "version": "3.14.21",
+      "filename": "cortex.chats-3.14.21.cortexapp",
+      "sha256": "ab780575700eb994f697b71f74c0115fa4d3f306f0883887264725edd7552c58",
       "platforms": [
         "windows-x64",
         "macos"
@@ -803,9 +803,9 @@
     {
       "id": "cortex.shell-standard",
       "name": "Стандартная тема Cortex",
-      "version": "2.21.9",
-      "filename": "cortex.shell-standard-2.21.9.cortexapp",
-      "sha256": "da9c74294fdd12030052e407ca32cb57d454fd18a77bfc48ab9c171bedae7106",
+      "version": "2.22.2",
+      "filename": "cortex.shell-standard-2.22.2.cortexapp",
+      "sha256": "8195abaa7dac2246e9b24ee36b30346ab4c83bb28564aff47693ba48b970b03a",
       "platforms": [
         "windows-x64",
         "macos"
